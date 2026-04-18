@@ -499,6 +499,7 @@ XMLDesc.CoordinateFrame = function(raw)
 end
 
 XMLDesc.Content = function(raw)
+	raw = tostring(raw)
 	return (raw == "") and "<null></null>"
 		or "<url>" .. XMLDesc.string(raw, true) .. "</url>"
 end
